@@ -35,7 +35,7 @@ export type Feature = { title: string; body: string };
 
 const es = {
   hero: {
-    eyebrow: "Software Engineer · End-to-end",
+    eyebrow: "Software Engineer · Java · IA aplicada",
     titleLead: "Construyo software",
     titleAccent: "de principio a fin.",
     subtitle:
@@ -52,9 +52,9 @@ const es = {
     title: "Sobre mí",
     lead: "Construyo productos completos, pensados para durar en producción.",
     paragraphs: [
-      "Llevo más de tres años construyendo software en entornos donde fallar sale caro: banca en CaixaBank, la administración de justicia en el Consejo General del Poder Judicial —ambos a través de Indra— y, ahora, un producto basado en IA en Mytic Innova. Sectores muy distintos con una misma constante: tratar la fiabilidad, la seguridad y el dato como requisitos, no como extras.",
+      "Llevo más de cinco años construyendo software en entornos donde fallar sale caro: banca en CaixaBank, la administración de justicia en el Consejo General del Poder Judicial —ambos a través de Indra— y, ahora, un producto basado en IA en Mytic Innova. Sectores muy distintos con una misma constante: tratar la fiabilidad, la seguridad y el dato como requisitos, no como extras.",
       "Trabajo de extremo a extremo: modelo de datos, arquitectura, APIs, frontend, despliegue y soporte cuando algo se rompe. El backend es donde voy más a fondo —Java y Spring Boot—, pero me muevo por todo el stack sin tratar ninguna capa como territorio ajeno. Reviso código y acompaño a quien empieza.",
-      "Me importa el cómo: prefiero una arquitectura que alguien entienda dentro de un año a una solución que solo llega a tiempo el viernes. Uso la IA (ChatGPT, Claude Code) como una herramienta más para ir rápido sin renunciar al criterio. Y cuando quiero construir un producto entero a mi manera, lo hago: así nació Caudal.",
+      "Me importa el cómo: prefiero una arquitectura que alguien entienda dentro de un año a una solución que solo llega a tiempo el viernes. Trabajo cada vez más con IA aplicada —integro LLMs, agentes con herramientas, MCP y RAG en producto— y la uso también (ChatGPT, Claude Code) como una herramienta más para ir rápido sin renunciar al criterio. Y cuando quiero construir un producto entero a mi manera, lo hago: así nació Caudal.",
     ],
     highlights: [
       "Construyo de extremo a extremo, del dato al frontend",
@@ -78,6 +78,7 @@ const es = {
           "Backend y frontend del producto, con APIs REST y modelos de datos diseñados para crecer.",
           "Arquitectura hexagonal, integración continua y despliegue sobre contenedores (Docker / Kubernetes).",
           "Participo en las decisiones técnicas y en las revisiones de código del equipo.",
+          "Integración de LLMs y agentes de IA en producto: tool calling, MCP y RAG.",
         ],
         stack: [
           "Java 17",
@@ -90,6 +91,10 @@ const es = {
           "Docker",
           "Kubernetes",
           "CI/CD",
+          "LLMs",
+          "Agentes de IA",
+          "MCP",
+          "RAG",
         ],
       },
       {
@@ -141,6 +146,25 @@ const es = {
     title: "Stack",
     subtitle: "Las herramientas con las que trabajo a diario.",
     groups: [
+      {
+        label: "IA & LLMs",
+        items: [
+          "Integración de LLMs",
+          "Anthropic API",
+          "OpenRouter",
+          "Google Gemini",
+          "Azure AI",
+          "Agentes de IA",
+          "Tool calling",
+          "MCP (Model Context Protocol)",
+          "RAG",
+          "Embeddings",
+          "Búsqueda híbrida (kNN + BM25)",
+          "Evaluación de LLMs",
+          "Prompt engineering",
+          "Streaming (SSE)",
+        ],
+      },
       {
         label: "Backend",
         items: [
@@ -206,7 +230,7 @@ const es = {
         items: ["Fortify", "SonarQube"],
       },
       {
-        label: "Metodología & IA",
+        label: "Metodología & asistentes IA",
         items: ["Scrum", "Jira", "Confluence", "ChatGPT", "Claude Code"],
       },
     ] as StackGroup[],
@@ -241,7 +265,7 @@ export type SiteContent = typeof es;
 
 const en: SiteContent = {
   hero: {
-    eyebrow: "Software Engineer · End-to-end",
+    eyebrow: "Software Engineer · Java · Applied AI",
     titleLead: "I build software",
     titleAccent: "end to end.",
     subtitle:
@@ -260,7 +284,7 @@ const en: SiteContent = {
     paragraphs: [
       "I've spent 5+ years building software in places where failing is expensive: banking at CaixaBank, the justice administration at Spain's General Council of the Judiciary (CGPJ) —both through Indra— and now an AI-driven product at Mytic Innova. Very different sectors with one constant: treating reliability, security and data as requirements, not extras.",
       "I work end to end: data model, architecture, APIs, frontend, deployment and support when something breaks. Backend is where I go deepest —Java and Spring Boot— but I move across the whole stack without treating any layer as someone else's job. I review code and support people who are starting out.",
-      "I care about the how: I'd rather write an architecture someone still understands a year from now than a solution that just makes it by Friday. I use AI (ChatGPT, Claude Code) as one more tool to move fast without giving up judgement. And when I want to build a whole product my way, I do — that's how Caudal came to be.",
+      "I care about the how: I'd rather write an architecture someone still understands a year from now than a solution that just makes it by Friday. I work more and more with applied AI —integrating LLMs, tool-using agents, MCP and RAG into product— and I also use it (ChatGPT, Claude Code) as one more tool to move fast without giving up judgement. And when I want to build a whole product my way, I do — that's how Caudal came to be.",
     ],
     highlights: [
       "I build end to end, from data to frontend",
@@ -284,6 +308,7 @@ const en: SiteContent = {
           "Backend and frontend of the product, with REST APIs and data models designed to grow.",
           "Hexagonal architecture, continuous integration and container-based deployment (Docker / Kubernetes).",
           "I take part in the team's technical decisions and code reviews.",
+          "Integrating LLMs and AI agents into product: tool calling, MCP and RAG.",
         ],
         stack: [
           "Java 17",
@@ -296,6 +321,10 @@ const en: SiteContent = {
           "Docker",
           "Kubernetes",
           "CI/CD",
+          "LLMs",
+          "AI agents",
+          "MCP",
+          "RAG",
         ],
       },
       {
@@ -347,6 +376,25 @@ const en: SiteContent = {
     title: "Stack",
     subtitle: "The tools I work with every day.",
     groups: [
+      {
+        label: "AI & LLMs",
+        items: [
+          "LLM integration",
+          "Anthropic API",
+          "OpenRouter",
+          "Google Gemini",
+          "Azure AI",
+          "AI agents",
+          "Tool calling",
+          "MCP (Model Context Protocol)",
+          "RAG",
+          "Embeddings",
+          "Hybrid search (kNN + BM25)",
+          "LLM evaluation",
+          "Prompt engineering",
+          "Streaming (SSE)",
+        ],
+      },
       {
         label: "Backend",
         items: [
@@ -412,7 +460,7 @@ const en: SiteContent = {
         items: ["Fortify", "SonarQube"],
       },
       {
-        label: "Ways of working & AI",
+        label: "Ways of working & AI assistants",
         items: ["Scrum", "Jira", "Confluence", "ChatGPT", "Claude Code"],
       },
     ] as StackGroup[],
@@ -445,7 +493,7 @@ const en: SiteContent = {
 
 const ca: SiteContent = {
   hero: {
-    eyebrow: "Software Engineer · End-to-end",
+    eyebrow: "Software Engineer · Java · IA aplicada",
     titleLead: "Construeixo software",
     titleAccent: "de principi a fi.",
     subtitle:
@@ -462,9 +510,9 @@ const ca: SiteContent = {
     title: "Sobre mi",
     lead: "Construeixo productes complets, pensats per durar en producció.",
     paragraphs: [
-      "Fa més de tres anys que construeixo software en entorns on fallar surt car: banca a CaixaBank, l'administració de justícia al Consell General del Poder Judicial —tots dos a través d'Indra— i, ara, un producte basat en IA a Mytic Innova. Sectors molt diferents amb una mateixa constant: tractar la fiabilitat, la seguretat i les dades com a requisits, no com a extres.",
+      "Fa més de cinc anys que construeixo software en entorns on fallar surt car: banca a CaixaBank, l'administració de justícia al Consell General del Poder Judicial —tots dos a través d'Indra— i, ara, un producte basat en IA a Mytic Innova. Sectors molt diferents amb una mateixa constant: tractar la fiabilitat, la seguretat i les dades com a requisits, no com a extres.",
       "Treballo d'extrem a extrem: model de dades, arquitectura, APIs, frontend, desplegament i suport quan alguna cosa es trenca. El backend és on aprofundeixo més —Java i Spring Boot—, però em moc per tot l'stack sense tractar cap capa com a territori aliè. Reviso codi i acompanyo qui comença.",
-      "M'importa el com: prefereixo una arquitectura que algú entengui d'aquí a un any abans que una solució que només arriba a temps el divendres. Faig servir la IA (ChatGPT, Claude Code) com una eina més per anar ràpid sense renunciar al criteri. I quan vull construir un producte sencer a la meva manera, ho faig: així va néixer Caudal.",
+      "M'importa el com: prefereixo una arquitectura que algú entengui d'aquí a un any abans que una solució que només arriba a temps el divendres. Treballo cada cop més amb IA aplicada —integro LLMs, agents amb eines, MCP i RAG en producte— i també la faig servir (ChatGPT, Claude Code) com una eina més per anar ràpid sense renunciar al criteri. I quan vull construir un producte sencer a la meva manera, ho faig: així va néixer Caudal.",
     ],
     highlights: [
       "Construeixo d'extrem a extrem, de les dades al frontend",
@@ -488,6 +536,7 @@ const ca: SiteContent = {
           "Backend i frontend del producte, amb APIs REST i models de dades dissenyats per créixer.",
           "Arquitectura hexagonal, integració contínua i desplegament sobre contenidors (Docker / Kubernetes).",
           "Participo en les decisions tècniques i en les revisions de codi de l'equip.",
+          "Integració de LLMs i agents d'IA en producte: tool calling, MCP i RAG.",
         ],
         stack: [
           "Java 17",
@@ -500,6 +549,10 @@ const ca: SiteContent = {
           "Docker",
           "Kubernetes",
           "CI/CD",
+          "LLMs",
+          "Agents d'IA",
+          "MCP",
+          "RAG",
         ],
       },
       {
@@ -551,6 +604,25 @@ const ca: SiteContent = {
     title: "Stack",
     subtitle: "Les eines amb què treballo cada dia.",
     groups: [
+      {
+        label: "IA i LLMs",
+        items: [
+          "Integració de LLMs",
+          "Anthropic API",
+          "OpenRouter",
+          "Google Gemini",
+          "Azure AI",
+          "Agents d'IA",
+          "Tool calling",
+          "MCP (Model Context Protocol)",
+          "RAG",
+          "Embeddings",
+          "Cerca híbrida (kNN + BM25)",
+          "Avaluació de LLMs",
+          "Prompt engineering",
+          "Streaming (SSE)",
+        ],
+      },
       {
         label: "Backend",
         items: [
@@ -610,7 +682,7 @@ const ca: SiteContent = {
         items: ["Fortify", "SonarQube"],
       },
       {
-        label: "Metodologia i IA",
+        label: "Metodologia i assistents IA",
         items: ["Scrum", "Jira", "Confluence", "ChatGPT", "Claude Code"],
       },
     ] as StackGroup[],
