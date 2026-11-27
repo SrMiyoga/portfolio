@@ -39,7 +39,7 @@ export function AuroraBackground() {
   ];
 
   return (
-    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div aria-hidden className="no-print pointer-events-none fixed inset-0 -z-10 overflow-hidden">
       {blobs.map((b, i) => (
         <Blob key={i} {...b} reduce={!!reduce} />
       ))}

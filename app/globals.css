@@ -164,9 +164,11 @@
    The .print-page wrapper holds the CV; .no-print hides chrome.
    ───────────────────────────────────────────────────────────── */
 @media print {
+  /* margin 0 also hides the browser's own date/URL header and footer; the
+     CV carries its own internal padding instead. */
   @page {
     size: A4;
-    margin: 14mm 14mm;
+    margin: 0;
   }
 
   html,
@@ -186,6 +188,15 @@
     padding: 0 !important;
     box-shadow: none !important;
     border: none !important;
+  }
+
+  /* Body of the CV: repeat top/bottom padding on every page, since the
+     page margin is 0 (see @page above). */
+  .cv-body {
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    padding-top: 7mm !important;
+    padding-bottom: 6mm !important;
   }
 
   /* Never split these blocks across pages */

@@ -73,7 +73,7 @@ const es = {
         period: "May 2026 — Actualidad",
         current: true,
         summary:
-          "Construyo producto a medida en un equipo Scrum. Ahora mismo, un coach pedagógico basado en IA para la Universidad Unifranz.",
+          "Construyo producto a medida en un equipo Scrum.",
         bullets: [
           "Backend y frontend del producto, con APIs REST y modelos de datos diseñados para crecer.",
           "Arquitectura hexagonal, integración continua y despliegue sobre contenedores (Docker / Kubernetes).",
@@ -303,7 +303,7 @@ const en: SiteContent = {
         period: "May 2026 — Present",
         current: true,
         summary:
-          "I build custom product in a Scrum team — currently an AI-based pedagogical coach for Unifranz University.",
+          "I build custom product in a Scrum team.",
         bullets: [
           "Backend and frontend of the product, with REST APIs and data models designed to grow.",
           "Hexagonal architecture, continuous integration and container-based deployment (Docker / Kubernetes).",
@@ -531,7 +531,7 @@ const ca: SiteContent = {
         period: "Maig 2026 — Actualitat",
         current: true,
         summary:
-          "Construeixo producte a mida en un equip Scrum. Ara mateix, un coach pedagògic basat en IA per a la Universitat Unifranz.",
+          "Construeixo producte a mida en un equip Scrum.",
         bullets: [
           "Backend i frontend del producte, amb APIs REST i models de dades dissenyats per créixer.",
           "Arquitectura hexagonal, integració contínua i desplegament sobre contenidors (Docker / Kubernetes).",

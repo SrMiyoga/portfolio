@@ -12,21 +12,21 @@ export function CvPage({ locale }: { locale: Locale }) {
   const L = cvLabels[locale];
 
   return (
-    <div className="min-h-dvh bg-surface">
+    <div className="min-h-dvh bg-surface print:min-h-0 print:bg-white">
       <SetLang locale={locale} />
       <CvToolbar locale={locale} current="design" />
 
-      <div className="mx-auto max-w-[920px] px-4 py-8 sm:py-12">
+      <div className="mx-auto max-w-[920px] px-4 py-8 sm:py-12 print:max-w-none print:p-0">
         <article className="print-page mx-auto bg-white text-zinc-900 shadow-xl shadow-black/10">
           {/* Header band */}
-          <header className="pdf-block flex items-center gap-6 border-b-2 border-[var(--color-accent)] bg-[color-mix(in_srgb,var(--color-accent)_7%,#ffffff)] px-10 pb-6 pt-10 sm:px-12">
+          <header className="pdf-block flex items-center gap-6 border-b-2 border-[var(--color-accent)] bg-[color-mix(in_srgb,var(--color-accent)_7%,#ffffff)] px-10 pb-6 pt-10 sm:px-12 print:pb-4 print:pt-6">
             <Image
               src="/pablo.jpg"
               alt={profile.name}
               width={104}
               height={104}
               priority
-              className="h-[104px] w-[104px] shrink-0 rounded-2xl object-cover ring-1 ring-zinc-200"
+              className="h-[104px] w-[104px] shrink-0 rounded-2xl object-cover ring-1 ring-zinc-200 print:h-[84px] print:w-[84px]"
               style={{ objectPosition: "center 26%" }}
             />
             <div className="min-w-0">
@@ -40,11 +40,11 @@ export function CvPage({ locale }: { locale: Locale }) {
           </header>
 
           {/* Two columns */}
-          <div className="grid grid-cols-1 gap-x-9 px-10 pb-10 pt-6 sm:grid-cols-[230px_1fr] sm:px-12">
+          <div className="cv-body grid grid-cols-1 gap-x-9 px-10 pb-10 pt-6 sm:grid-cols-[230px_1fr] sm:px-12">
             {/* Sidebar */}
-            <aside className="space-y-5">
+            <aside className="space-y-5 print:space-y-2.5">
               <SideBlock title={L.contact}>
-                <ul className="space-y-1.5 text-[12.5px] text-zinc-700">
+                <ul className="space-y-1.5 text-[12.5px] text-zinc-700 print:space-y-1">
                   <li className="flex items-center gap-2">
                     <Mail className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
                     <span className="break-all">{profile.email}</span>
@@ -68,18 +68,18 @@ export function CvPage({ locale }: { locale: Locale }) {
                 </ul>
               </SideBlock>
 
-              <SideBlock title={L.skills}>
-                <div className="space-y-2.5">
+              <SideBlock title={L.skills} splittable>
+                <div className="space-y-2.5 print:space-y-1">
                   {c.stack.groups.map((g) => (
-                    <div key={g.label}>
-                      <p className="mb-1 text-[10.5px] font-semibold uppercase tracking-wide text-zinc-500">
+                    <div key={g.label} className="pdf-block">
+                      <p className="mb-1 text-[10.5px] font-semibold uppercase tracking-wide text-zinc-500 print:mb-0.5 print:text-[9.5px]">
                         {g.label}
                       </p>
-                      <div className="flex flex-wrap gap-1">
+                      <div className="flex flex-wrap gap-1 print:gap-[3px]">
                         {g.items.map((it) => (
                           <span
                             key={it}
-                            className="rounded border border-zinc-200 bg-zinc-50 px-1.5 py-0.5 text-[10.5px] leading-none text-zinc-700"
+                            className="rounded border border-zinc-200 bg-zinc-50 px-1.5 py-0.5 text-[10.5px] leading-none text-zinc-700 print:px-1 print:py-[1.5px] print:text-[9.5px]"
                           >
                             {it}
                           </span>
@@ -91,7 +91,7 @@ export function CvPage({ locale }: { locale: Locale }) {
               </SideBlock>
 
               <SideBlock title={L.languages}>
-                <ul className="space-y-1 text-[12.5px]">
+                <ul className="space-y-1 text-[12.5px] print:space-y-0.5">
                   {c.education.languages.map((l) => (
                     <li key={l.name}>
                       <span className="font-medium text-zinc-900">{l.name}</span>
@@ -166,10 +166,18 @@ export function CvPage({ locale }: { locale: Locale }) {
   );
 }
 
-function SideBlock({ title, children }: { title: string; children: React.ReactNode }) {
+function SideBlock({
+  title,
+  children,
+  splittable = false,
+}: {
+  title: string;
+  children: React.ReactNode;
+  splittable?: boolean;
+}) {
   return (
-    <section className="pdf-block">
-      <h2 className="mb-2 border-b border-zinc-200 pb-1 text-[11px] font-bold uppercase tracking-[0.1em] text-zinc-500">
+    <section className={splittable ? undefined : "pdf-block"}>
+      <h2 className="mb-2 border-b border-zinc-200 pb-1 text-[11px] font-bold uppercase tracking-[0.1em] text-zinc-500 print:mb-1.5">
         {title}
       </h2>
       {children}
