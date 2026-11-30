@@ -72,14 +72,14 @@ export function CvPage({ locale }: { locale: Locale }) {
                 <div className="space-y-2.5 print:space-y-1">
                   {c.stack.groups.map((g) => (
                     <div key={g.label} className="pdf-block">
-                      <p className="mb-1 text-[10.5px] font-semibold uppercase tracking-wide text-zinc-500 print:mb-0.5 print:text-[9.5px]">
+                      <p className="mb-1 text-[10.5px] font-semibold uppercase tracking-wide text-zinc-500 print:mb-0.5 print:text-[9px]">
                         {g.label}
                       </p>
                       <div className="flex flex-wrap gap-1 print:gap-[3px]">
                         {g.items.map((it) => (
                           <span
                             key={it}
-                            className="rounded border border-zinc-200 bg-zinc-50 px-1.5 py-0.5 text-[10.5px] leading-none text-zinc-700 print:px-1 print:py-[1.5px] print:text-[9.5px]"
+                            className="rounded border border-zinc-200 bg-zinc-50 px-1.5 py-0.5 text-[10.5px] leading-none text-zinc-700 print:px-1 print:py-[1px] print:text-[9px]"
                           >
                             {it}
                           </span>
